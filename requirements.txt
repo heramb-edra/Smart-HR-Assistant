@@ -1,0 +1,20 @@
+# LLM Provider
+openai
+tiktoken
+
+# Vector Database
+supabase
+sentence-transformers
+
+# PostgreSQL adapter for direct database access
+psycopg2-binary
+
+# Google Sheets
+gspread
+oauth2client
+google-auth
+
+# Utilities
+python-dotenv
+python-dateutil
+pydantic
